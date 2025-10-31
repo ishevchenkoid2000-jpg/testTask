@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/test_task
+    username: postgres
+    password: Root99
+    driver-class-name: org.postgresql.Driver
